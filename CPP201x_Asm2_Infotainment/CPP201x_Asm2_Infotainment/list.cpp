@@ -1,0 +1,1 @@
+﻿// viết chung 2 file .h để tránh lỗi 

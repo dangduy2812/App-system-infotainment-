@@ -1,0 +1,14 @@
+Common:A;A@gmail.com;99999999;12;100 | General:N/A | Sound:N/A | Display:10;20;30
+Common:B;B@gmail.com;88888888;34;200 | General:N/A | Sound:N/A | Display:40;15;25
+Common:C;C@gmail.com;77777777;56;300 | General:English;(GMT+07:00) | Sound:N/A | Display:N/A
+Common:D;D@gmail.com;66666666;78;400 | General:Japanese;(GMT+09:00) | Sound:N/A | Display:N/A
+Common:E;E@gmail.com;55555555;90;500 | General:N/A | Sound:12;22;32;42 | Display:N/A
+Common:F;F@gmail.com;44444444;21;600 | General:N/A | Sound:11;33;22;44 | Display:N/A
+Common:G;G@gmail.com;33333333;45;700 | General:Vietnamese;(GMT+07:00) | Sound:10;20;30;40 | Display:15;25;35
+Common:H;H@gmail.com;22222222;67;800 | General:Spanish;(GMT+01:00) | Sound:12;24;36;48 | Display:20;30;40
+Common:I;I@gmail.com;11111111;89;900 | General:Arabic;(GMT+03:00) | Sound:14;28;42;56 | Display:30;40;50
+Common:test;test@gmail.com;12345678;10;10 | General:N/A | Sound:N/A | Display:10;10;10
+Common:HuHU;huhun@gmail.com;12341234;2323;23 | General:N/A | Sound:N/A | Display:23;23;23
+Common:Dang;dangnguyen@gmail.com;11111112;12;23 | General:N/A | Sound:N/A | Display:34;45;56
+Common:Dong;dongnguyen@gmail.com;22222223;10;10 | General:English;(GMT-12:00) | Sound:34;12;2;34 | Display:12;23;34
+Common:Dang;dangnguyen@gmail.com;12121212;0;2000 | General:Vietnamese;(GMT+07:00) | Sound:N/A | Display:10;20;30

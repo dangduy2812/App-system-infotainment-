@@ -1,0 +1,13 @@
+# Visual Studio / build output
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.exe
+*.recipe
+*.vcxproj.user

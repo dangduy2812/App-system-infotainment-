@@ -58,6 +58,5 @@ Yêu cầu: Bộ thư viện chuẩn C++17 trở lên.
 3. Thông tin người viết chương trình
 
 Họ tên: Nguyễn Phan Duy Đăng
-Email: dangnpdfx58839@funix.edu.vn
 Mã học viên (MHV): dangnpdfx58839
 Môn học: CPP201x
